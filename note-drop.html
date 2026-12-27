@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note Drop</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+
+<style>
+/* Obsidian's default dark colours: neutral greys with a purple accent */
+:root {
+    color-scheme: dark;
+    --main: #1e1e1e;
+    --side: #262626;
+    --field: #2a2a2a;
+    --raised: #363636;
+    --hover: rgba(255, 255, 255, 0.07);
+    --line: #363636;
+    --field-line: #424242;
+    --ink: #dadada;
+    --muted: #a6a6a6;
+    --accent: #7549e0;
+    --accent-hover: #8359ec;
+    --accent-text: #a88bfa;
+    --accent-soft: rgba(138, 92, 245, 0.24);
+    --warn: #e9973f;
+    --warn-soft: rgba(233, 151, 63, 0.12);
+    --bad: #fb6d7c;
+    --bad-soft: rgba(251, 70, 76, 0.12);
+    --indent: 17px;
+}
+
+/* Layout */
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body { margin: 0; }
+
+.totalcontainer {
+    height: 100dvh;
+    display: flex;
+}
+
+.sidebar {
+    flex: 0 0 clamp(230px, 30vw, 320px);
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.workspace {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.tabbar {
+    flex: 0 0 40px;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 0.75em;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 0.25em;
+    padding: 0.5em;
+}
+
+.connect { padding: 1em; }
+.connect button { margin-top: 1em; }
+
+.folderlist, .notelist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.folderlist {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 0.25em 0.5em 1em;
+}
+
+.folderrow {
+    --depth: 0;
+    display: flex;
+    align-items: center;
+    padding-left: calc(var(--depth) * var(--indent));
+}
+
+.toggle, .spacer { flex: 0 0 24px; }
+
+.folder {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.foldername {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.newfolder {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    padding: 0 0.5em 0.5em;
+}
+
+.newfolder input { flex: 1 1 100%; }
+
+.filter { flex: 1; }
+
+input { min-width: 0; }
+
+.vaultbar {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5em;
+    padding: 0.5em 0.5em 0.5em 1em;
+}
+
+.vaultname {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.page {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.readable {
+    max-width: 700px;       /* Obsidian's readable line length */
+    width: 90%;
+    min-height: 100%;
+    margin: 0 auto;
+    padding: 2em 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25em;
+}
+
+.note { padding: 0.35em 0; }
+
+.noterow {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.noterow input { flex: 1; }
+
+.callout {
+    margin: 0.4em 0 0.6em;
+    padding: 0.75em 1em;
+    overflow-wrap: anywhere;
+}
+
+.conflict {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin-top: 0.75em;
+}
+
+.dropzone {
+    flex: 1 0 11em;
+    max-height: 22em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    padding: 1em;
+    text-align: center;
+}
+
+.placebar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em 1em;
+    padding: 0.6em 1em;
+}
+
+.destination {
+    flex: 1 1 12em;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.notice {
+    position: fixed;
+    top: 48px;
+    right: 12px;
+    z-index: 1;
+    width: min(320px, calc(100% - 24px));
+    padding: 0.8em 1em;
+    overflow-wrap: anywhere;
+}
+
+.noticebuttons {
+    display: flex;
+    gap: 0.5em;
+    margin-top: 0.6em;
+}
+
+/* Styling */
+
+body {
+    background: var(--main);
+    color: var(--ink);
+    font: 0.9375rem/1.5 Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+h1, h2, p { margin: 0; }
+
+.sidebar {
+    background: var(--side);
+    border-right: 1px solid var(--line);
+    font-size: 0.8125rem;
+}
+
+.tabbar {
+    background: var(--side);
+    border-bottom: 1px solid var(--line);
+}
+
+/* The open tab joins the page below it */
+.tab {
+    margin-bottom: -1px;
+    padding: 0.45em 1.25em;
+    background: var(--main);
+    border: 1px solid var(--line);
+    border-bottom-color: var(--main);
+    border-radius: 8px 8px 0 0;
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.inlinetitle {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.muted { color: var(--muted); }
+
+button, input {
+    min-height: 30px;
+    border-radius: 5px;
+    color: inherit;
+    font: inherit;
+    font-size: 0.8125rem;
+}
+
+button {
+    padding: 0.25em 0.9em;
+    border: 1px solid var(--field-line);
+    background: var(--raised);
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) { background-image: linear-gradient(var(--hover), var(--hover)); }
+button:disabled { opacity: 0.5; cursor: default; }
+
+input {
+    padding: 0.25em 0.6em;
+    border: 1px solid var(--field-line);
+    background: var(--field);
+}
+
+input::placeholder { color: var(--muted); opacity: 1; }
+
+:focus-visible {
+    outline: 2px solid var(--accent-text);
+    outline-offset: -1px;
+}
+
+.primary {
+    background: var(--accent);
+    border-color: transparent;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.primary:hover:not(:disabled) { background: var(--accent-hover); }
+
+.iconbutton, .toggle, .folder, .link {
+    border-color: transparent;
+    background: transparent;
+}
+
+.iconbutton {
+    flex: 0 0 30px;
+    padding: 0;
+    color: var(--muted);
+}
+
+.iconbutton svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+    margin: auto;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.link { color: var(--accent-text); font-size: 0.9375rem; }
+
+/* Vertical guides, one under each parent's arrow */
+.folderrow {
+    background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px var(--indent))
+        12px 0 / calc(var(--depth) * var(--indent)) 100% no-repeat;
+}
+
+.toggle, .folder { min-height: 28px; }
+.toggle { padding: 0; color: var(--muted); }
+.toggle svg { width: 8px; height: 8px; }
+.toggle.open svg { transform: rotate(90deg); }
+
+.folder { padding: 0.2em 0.5em; color: var(--muted); }
+.folder:hover { color: var(--ink); }
+.folder.picked { background: var(--accent-soft); color: var(--ink); font-weight: 500; }
+
+.folder.over {
+    background: var(--accent);
+    color: #ffffff;
+}
+
+.vaultbar { border-top: 1px solid var(--line); }
+.vaultname { font-weight: 600; }
+
+.callout { border-radius: 4px; font-size: 0.875rem; }
+.callout.warn { background: var(--warn-soft); }
+.callout.bad { background: var(--bad-soft); }
+.callouttitle { font-weight: 600; }
+.warn .callouttitle { color: var(--warn); }
+.bad .callouttitle { color: var(--bad); }
+
+.dropzone {
+    border: 1px dashed var(--field-line);
+    border-radius: 8px;
+    color: var(--muted);
+}
+
+.dropzone.over {
+    border-color: var(--accent-text);
+    background: var(--accent-soft);
+    color: var(--ink);
+}
+
+.placebar {
+    background: var(--side);
+    border-top: 1px solid var(--line);
+    font-size: 0.8125rem;
+}
+
+.notice {
+    background: var(--raised);
+    border: 1px solid var(--field-line);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    font-size: 0.8125rem;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .totalcontainer { flex-direction: column; }
+    .sidebar {
+        flex: 0 1 auto;
+        max-height: 45dvh;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+    .readable { padding: 1.25em 0; }
+    .dropzone { flex-basis: 8em; }
+    .inlinetitle { font-size: 1.4rem; }
+    .notice { top: auto; bottom: 72px; }    /* keep the folders uncovered */
+}
+
+@media (pointer: coarse) {
+    button, input { min-height: 40px; }
+    input { font-size: 16px; }
+    .iconbutton { flex-basis: 40px; }
+    .toggle, .folder { min-height: 40px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="totalcontainer">
+
+<!-- Sidebar: the vault's folders -->
+<aside class="sidebar" aria-label="Folders">
+
+    <div id="connect" class="connect">
+        <p id="connectText" class="muted"></p>
+        <button id="connectButton" class="primary"></button>
+    </div>
+
+    <div id="toolbar" class="toolbar" hidden>
+        <input id="filter" class="filter" type="search" placeholder="Filter folders" aria-label="Filter folders">
+        <button id="newFolder" class="iconbutton" title="New folder" aria-label="New folder">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2.5 3H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM12 10.5v6M9 13.5h6"/></svg>
+        </button>
+        <button id="refresh" class="iconbutton" title="Refresh folders" aria-label="Refresh folders">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5M20 4v4.5h-4.5"/></svg>
+        </button>
+    </div>
+
+    <form id="newFolderForm" class="newfolder" hidden>
+        <input id="newFolderName" aria-label="New folder name" autocomplete="off">
+        <button class="primary">Create</button>
+        <button type="button" id="cancelFolder">Cancel</button>
+    </form>
+
+    <ul id="folderList" class="folderlist" hidden></ul>
+
+    <div id="vaultBar" class="vaultbar" hidden>
+        <span id="vaultName" class="vaultname"></span>
+        <button id="changeVault">Change vault</button>
+    </div>
+
+<!-- Closes sidebar -->
+</aside>
+
+<!-- Workspace: the notes waiting to be placed -->
+<main class="workspace">
+
+    <header class="tabbar"><h1 class="tab">Note Drop</h1></header>
+
+    <div class="page">
+    <div class="readable">
+        <h2 class="inlinetitle">Notes to place</h2>
+        <ul id="noteList" class="notelist" hidden></ul>
+        <div id="dropzone" class="dropzone">
+            <p>Drop .md files here<span id="dropHint" hidden>, or straight onto a folder</span></p>
+            <button id="browse" class="link">Browse files</button>
+            <input id="fileInput" type="file" accept=".md,.markdown" multiple hidden>
+        </div>
+    <!-- Closes readable column -->
+    </div>
+    <!-- Closes page -->
+    </div>
+
+    <footer class="placebar">
+        <span id="destination" class="destination muted"></span>
+        <button id="place" class="primary" disabled>Place notes</button>
+    </footer>
+
+<!-- Closes workspace -->
+</main>
+
+<div id="message" class="notice" hidden>
+    <p id="messageText" role="status"></p>
+    <div class="noticebuttons">
+        <button id="undo" hidden>Undo</button>
+        <button id="dismiss">Dismiss</button>
+    </div>
+<!-- Closes notice -->
+</div>
+
+<!-- Closes total container -->
+</div>
+
+<script>
+"use strict";
+
+/* ---------- State ---------- */
+
+let vault = null;          // the folder handle you chose
+let connected = false;     // true once Chrome lets us read and write it
+let folders = [];          // every folder: { path, name, depth, handle, hasKids }
+let selected = "";         // path of the picked folder ("" is the top of the vault)
+let open = new Set([""]);  // paths of expanded folders
+let notes = [];            // waiting notes: { file, stem, ext, problem, conflict }
+let lastPlaced = [];       // what Undo would reverse
+let scanning = false;
+let lastScan = 0;
+let work = Promise.resolve();   // file jobs run one after another
+
+const $ = id => document.getElementById(id);
+
+/* ---------- Remembering the vault between visits ---------- */
+
+function database() {
+    return new Promise((resolve, reject) => {
+        const request = indexedDB.open("note-drop", 1);
+        request.onupgradeneeded = () => request.result.createObjectStore("settings");
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+    });
+}
+
+async function remember(key, value) {
+    try {
+        const db = await database();
+        db.transaction("settings", "readwrite").objectStore("settings").put(value, key);
+    } catch (error) {
+        console.warn("Could not save setting", key, error);
+    }
+}
+
+async function recall(key) {
+    try {
+        const db = await database();
+        return await new Promise((resolve, reject) => {
+            const request = db.transaction("settings").objectStore("settings").get(key);
+            request.onsuccess = () => resolve(request.result);
+            request.onerror = () => reject(request.error);
+        });
+    } catch (error) {
+        console.warn("Could not load setting", key, error);
+    }
+}
+
+/* ---------- Vault and folders ---------- */
+
+async function chooseVault() {
+    let picked;
+    try {
+        picked = await window.showDirectoryPicker({ id: "note-drop-vault", mode: "readwrite" });
+    } catch (error) {
+        if (error.name !== "AbortError") say("Could not open that folder: " + error.message);
+        return;
+    }
+    vault = picked;
+    selected = "";
+    open = new Set([""]);
+    clearUndo();
+    remember("vault", vault);
+    remember("selected", "");
+    await openVault();
+}
+
+async function reconnect() {
+    const answer = await vault.requestPermission({ mode: "readwrite" });
+    if (answer === "granted") await openVault();
+    else say("Chrome needs permission to save into " + vault.name + ". Reconnect to try again.");
+}
+
+async function openVault() {
+    connected = true;
+    folders = [];
+    $("filter").value = "";
+    render();
+    await scan();
+}
+
+async function listFolders(handle, path, depth) {
+    const item = { path, name: handle.name, depth, handle, hasKids: false };
+    const kids = [];
+    for await (const child of handle.values()) {
+        // Skip hidden folders such as .obsidian, .trash and .git
+        if (child.kind === "directory" && !child.name.startsWith(".")) kids.push(child);
+    }
+    kids.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+    item.hasKids = kids.length > 0;
+    const lists = await Promise.all(kids.map(async kid => {
+        try {
+            return await listFolders(kid, path ? path + "/" + kid.name : kid.name, depth + 1);
+        } catch (error) {
+            console.warn("Skipped a folder that could not be read:", kid.name, error);
+            return [];
+        }
+    }));
+    return [item, ...lists.flat()];
+}
+
+async function scan() {
+    if (scanning || !connected) return;
+    scanning = true;
+    try {
+        const found = await listFolders(vault, "", 0);
+        const changed = found.map(f => f.path).join("\n") !== folders.map(f => f.path).join("\n");
+        folders = found;
+        if (!findFolder(selected)) selected = "";
+        // Redraw only when something changed, so a background refresh can't swallow a click
+        if (changed) render();
+    } catch (error) {
+        handleVaultError(error);
+    } finally {
+        scanning = false;
+        lastScan = Date.now();
+    }
+}
+
+function handleVaultError(error) {
+    if (error.name === "NotAllowedError") {
+        connected = false;
+        render();
+        say("Chrome's permission for this vault ended. Reconnect to continue.");
+    } else if (error.name === "NotFoundError") {
+        connected = false;
+        vault = null;
+        render();
+        say("That vault folder has been moved or deleted. Choose it again.");
+    } else {
+        say("Could not read the vault: " + error.message);
+    }
+}
+
+function findFolder(path) {
+    return folders.find(folder => folder.path === path);
+}
+
+function label(path) {
+    return path ? vault.name + " / " + path.split("/").join(" / ") : vault.name + " (top level)";
+}
+
+function selectFolder(path) {
+    selected = path;
+    remember("selected", path);
+    render();
+}
+
+function revealFolder(path) {
+    const parts = path.split("/");
+    open.add("");
+    for (let i = 1; i < parts.length; i++) open.add(parts.slice(0, i).join("/"));
+}
+
+async function createFolder(event) {
+    event.preventDefault();
+    const name = $("newFolderName").value.trim();
+    const problem = nameProblem(name);
+    if (problem) return say(problem);
+    const parent = findFolder(selected);
+    if (!parent) return;
+    try {
+        await parent.handle.getDirectoryHandle(name, { create: true });
+    } catch (error) {
+        return say("Could not create the folder: " + error.message);
+    }
+    selected = parent.path ? parent.path + "/" + name : name;
+    revealFolder(selected);
+    $("newFolderForm").hidden = true;
+    $("filter").value = "";
+    // Read the folders again; if a refresh is already running, wait for it first
+    while (scanning) await new Promise(resolve => setTimeout(resolve, 50));
+    const wanted = selected || (parent.path ? parent.path + "/" + name : name);
+    await scan();
+    if (findFolder(wanted)) selectFolder(wanted);
+}
+
+/* ---------- Notes ---------- */
+
+function addFiles(files) {
+    const added = [];
+    const ignored = [];
+    for (const file of files) {
+        const match = file.name.match(/^(.+)(\.md|\.markdown)$/i);
+        if (match) added.push({ file, stem: match[1], ext: match[2], problem: "", conflict: false });
+        else ignored.push(file.name);
+    }
+    notes.push(...added);
+    if (ignored.length) say("Skipped " + ignored.join(", ") + ". Only .md files can be placed.");
+    render();
+    return added;
+}
+
+function nameProblem(name) {
+    if (!name) return "Enter a name.";
+    if (/[\\/:*?"<>|\u0000-\u001f]/.test(name)) return 'Names can\'t contain \\ / : * ? " < > |';
+    if (name.startsWith(".") || /[. ]$/.test(name)) return "Names can't start with a dot, or end with a dot or space.";
+    return "";
+}
+
+async function nameTaken(folder, name) {
+    try {
+        await folder.getFileHandle(name);
+        return true;
+    } catch (error) {
+        if (error.name === "NotFoundError") return false;
+        if (error.name === "TypeMismatchError") return true;   // a folder has this name
+        throw error;
+    }
+}
+
+async function freeName(folder, stem, ext) {
+    for (let number = 1; ; number++) {
+        const name = stem + " " + number + ext;
+        if (!await nameTaken(folder, name)) return name;
+    }
+}
+
+async function writeFile(handle, data) {
+    const writer = await handle.createWritable();
+    try {
+        await writer.write(data);
+        await writer.close();
+    } catch (error) {
+        await writer.abort().catch(() => {});
+        throw error;
+    }
+}
+
+/* Puts one note in a folder. mode is "ask", "keep" (both) or "replace". */
+async function placeOne(note, folder, mode) {
+    const stem = note.stem.trim();
+    note.conflict = false;
+    note.problem = nameProblem(stem);
+    if (note.problem) return null;
+
+    // Make sure the source can be read before touching the vault
+    let data;
+    try {
+        data = await note.file.arrayBuffer();
+    } catch {
+        note.problem = "This file changed or moved after you dropped it. Remove it and drop it again.";
+        return null;
+    }
+
+    let name = stem + note.ext;
+    let previous = null;
+    const taken = await nameTaken(folder.handle, name);
+    if (taken && mode === "ask") {
+        note.conflict = true;
+        note.conflictPath = folder.path;
+        return null;
+    }
+    if (taken && mode === "keep") name = await freeName(folder.handle, stem, note.ext);
+    if (taken && mode === "replace") {
+        const old = await folder.handle.getFileHandle(name);
+        previous = await (await old.getFile()).arrayBuffer();
+    }
+
+    const handle = await folder.handle.getFileHandle(name, { create: true });
+    try {
+        await writeFile(handle, data);
+    } catch (error) {
+        // Don't leave an empty file behind
+        if (!previous) await folder.handle.removeEntry(name).catch(() => {});
+        throw error;
+    }
+    const saved = await handle.getFile();
+    return { note, folder, name, handle, previous, size: saved.size, time: saved.lastModified };
+}
+
+function placeNotes(batch, path, mode) {
+    work = work.then(() => placeBatch(batch, path, mode)).catch(error => say("Something went wrong: " + error.message));
+    return work;
+}
+
+async function placeBatch(batch, path, mode) {
+    const folder = findFolder(path);
+    if (!folder) return say("That folder no longer exists. Pick another one.");
+    $("place").disabled = true;
+
+    const placed = [];
+    for (const note of batch) {
+        if (!notes.includes(note)) continue;
+        try {
+            const result = await placeOne(note, folder, mode);
+            if (result) {
+                placed.push(result);
+                notes = notes.filter(other => other !== note);
+            }
+        } catch (error) {
+            if (error.name === "NotAllowedError") {
+                handleVaultError(error);
+                break;
+            }
+            note.problem = error.name === "NotFoundError"
+                ? "That folder has been moved or deleted. Refresh and pick another one."
+                : "Could not save: " + error.message;
+        }
+    }
+
+    if (placed.length) {
+        lastPlaced = placed;
+        const what = placed.length === 1 ? placed[0].name : placed.length + " notes";
+        say("Placed " + what + " in " + label(path), true);
+    }
+    render();
+}
+
+function undo() {
+    work = work.then(async () => {
+        const batch = lastPlaced;
+        const kept = [];
+        clearUndo();
+        for (const item of batch) {
+            try {
+                const now = await item.handle.getFile();
+                // Never undo over edits made since the note was placed
+                if (now.size !== item.size || now.lastModified !== item.time) {
+                    kept.push(item.name);
+                    continue;
+                }
+                if (item.previous) await writeFile(item.handle, item.previous);
+                else await item.folder.handle.removeEntry(item.name);
+                notes.push(item.note);
+            } catch (error) {
+                console.warn("Undo failed for", item.name, error);
+                kept.push(item.name);
+            }
+        }
+        say(kept.length
+            ? "Left in place because it was edited, moved or locked: " + kept.join(", ")
+            : "Undone. The notes are back in your list.");
+        render();
+    });
+    return work;
+}
+
+/* ---------- Drawing the page ---------- */
+
+function make(tag, className, text) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text) element.textContent = text;
+    return element;
+}
+
+function arrow() {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 10 10");
+    svg.setAttribute("aria-hidden", "true");
+    const shape = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    shape.setAttribute("d", "M2.5 0.5 8 5 2.5 9.5z");
+    shape.setAttribute("fill", "currentColor");
+    svg.append(shape);
+    return svg;
+}
+
+function button(text, action) {
+    const element = make("button", "", text);
+    element.type = "button";
+    element.onclick = action;
+    return element;
+}
+
+function callout(kind, title, text) {
+    const box = make("div", "callout " + kind);
+    box.append(make("p", "callouttitle", title), make("p", "", text));
+    return box;
+}
+
+function say(text, canUndo = false) {
+    $("messageText").textContent = text;
+    $("undo").hidden = !canUndo;
+    $("message").hidden = false;
+}
+
+function clearUndo() {
+    lastPlaced = [];
+    $("undo").hidden = true;
+}
+
+function render() {
+    renderConnection();
+    renderNotes();
+    renderFolders();
+    renderPlaceBar();
+}
+
+function renderConnection() {
+    const supported = "showDirectoryPicker" in window;
+    $("vaultName").textContent = vault ? vault.name : "";
+    $("vaultBar").hidden = !vault;
+    $("connect").hidden = connected;
+    $("toolbar").hidden = !connected;
+    $("folderList").hidden = !connected;
+    $("dropHint").hidden = !connected;
+    if (!connected) $("newFolderForm").hidden = true;
+
+    $("connectButton").hidden = !supported;
+    $("connectButton").textContent = vault ? "Reconnect " + vault.name : "Choose vault folder";
+    $("connectText").textContent = !supported
+        ? "This browser can't save into folders. Open this page in Chrome or Edge."
+        : vault
+            ? "Chrome asks again after a restart. Pick “Allow on every visit” if it's offered."
+            : "Pick your vault once and it will be remembered here.";
+}
+
+function renderNotes() {
+    const list = $("noteList");
+    list.replaceChildren();
+    list.hidden = notes.length === 0;
+
+    for (const note of notes) {
+        const item = make("li", "note");
+        const row = make("div", "noterow");
+
+        const input = make("input");
+        input.value = note.stem;
+        input.setAttribute("aria-label", "Name for " + note.file.name);
+        input.oninput = () => {
+            note.stem = input.value;
+            note.conflict = false;
+            note.problem = "";
+            item.querySelectorAll(".callout").forEach(old => old.remove());
+        };
+
+        const remove = button("Remove", () => {
+            notes = notes.filter(other => other !== note);
+            render();
+        });
+        remove.setAttribute("aria-label", "Remove " + note.file.name + " from the list");
+        row.append(input, make("span", "muted", note.ext), remove);
+        item.append(row);
+
+        if (note.problem) item.append(callout("bad", "Not placed", note.problem));
+        if (note.conflict && connected) {
+            const path = note.conflictPath;
+            const box = callout("warn", "Name already used", "A note with this name is already in " + label(path) + ".");
+            const choices = make("div", "conflict");
+            choices.append(
+                button("Keep both", () => placeNotes([note], path, "keep")),
+                button("Replace existing", () => placeNotes([note], path, "replace"))
+            );
+            box.append(choices);
+            item.append(box);
+        }
+        list.append(item);
+    }
+}
+
+function visibleFolders() {
+    const words = $("filter").value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (words.length) {
+        return folders.filter(f => f.path && words.every(word => f.path.toLowerCase().includes(word)));
+    }
+    // A folder shows only when every folder above it is open
+    return folders.filter(folder => {
+        if (!folder.path) return true;
+        const parts = folder.path.split("/");
+        return open.has("") && parts.slice(0, -1).every((_, i) => open.has(parts.slice(0, i + 1).join("/")));
+    });
+}
+
+function renderFolders() {
+    if (!connected) return;
+    const list = $("folderList");
+    const filtering = $("filter").value.trim() !== "";
+    const focusedPath = document.activeElement?.dataset?.path;
+    const focusedClass = document.activeElement?.classList.contains("toggle") ? ".toggle" : ".folder";
+    const scroll = list.scrollTop;
+    const shown = visibleFolders();
+    list.replaceChildren();
+
+    if (!shown.length) {
+        list.append(make("li", "muted", folders.length ? "No folders match that filter." : "Reading folders…"));
+        return;
+    }
+
+    for (const folder of shown) {
+        const row = make("li", "folderrow");
+        if (!filtering) {
+            row.style.setProperty("--depth", Math.min(folder.depth, 8));
+            if (folder.hasKids) {
+                const isOpen = open.has(folder.path);
+                const toggle = button("", () => {
+                    if (isOpen) open.delete(folder.path);
+                    else open.add(folder.path);
+                    renderFolders();
+                });
+                toggle.className = "toggle" + (isOpen ? " open" : "");
+                toggle.dataset.path = folder.path;
+                toggle.setAttribute("aria-expanded", isOpen);
+                toggle.setAttribute("aria-label", "Subfolders of " + folder.name);
+                toggle.append(arrow());
+                row.append(toggle);
+            } else {
+                row.append(make("span", "spacer"));
+            }
+        }
+
+        const pick = button("", () => selectFolder(folder.path));
+        pick.className = "folder" + (folder.path === selected ? " picked" : "");
+        pick.dataset.path = folder.path;
+        pick.title = folder.path || folder.name;
+        pick.setAttribute("aria-pressed", folder.path === selected);
+        pick.append(make("span", "foldername", filtering ? folder.path.split("/").join(" / ") : folder.name));
+        row.append(pick);
+        list.append(row);
+    }
+
+    list.scrollTop = scroll;
+    if (focusedPath !== undefined) {
+        [...list.querySelectorAll(focusedClass)].find(b => b.dataset.path === focusedPath)?.focus();
+    }
+}
+
+function renderPlaceBar() {
+    const ready = connected && findFolder(selected);
+    $("destination").textContent = ready ? "To: " + label(selected) : "Choose a vault folder first";
+    $("place").textContent = notes.length === 1 ? "Place note" : notes.length ? "Place " + notes.length + " notes" : "Place notes";
+    $("place").disabled = !ready || !notes.length;
+}
+
+/* ---------- Drag and drop ---------- */
+
+let hovered = null;
+let openTimer = 0;
+
+function setHover(target) {
+    if (target === hovered) return;
+    clearTimeout(openTimer);
+    hovered?.classList.remove("over");
+    hovered = target;
+    hovered?.classList.add("over");
+
+    // Hold a file over a closed folder to open it
+    const path = target?.dataset.path;
+    if (path !== undefined && findFolder(path)?.hasKids && !open.has(path) && !$("filter").value) {
+        openTimer = setTimeout(() => {
+            open.add(path);
+            renderFolders();
+        }, 700);
+    }
+}
+
+document.addEventListener("dragover", event => {
+    if (!event.dataTransfer.types.includes("Files")) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = "copy";
+    setHover(event.target.closest?.(".folder") || $("dropzone"));
+});
+
+document.addEventListener("dragleave", event => {
+    if (!event.relatedTarget) setHover(null);
+});
+
+document.addEventListener("drop", event => {
+    if (!event.dataTransfer.types.includes("Files")) return;
+    event.preventDefault();
+    const folder = event.target.closest?.(".folder");
+    setHover(null);
+    const added = addFiles(event.dataTransfer.files);
+    if (folder && added.length) placeNotes(added, folder.dataset.path, "ask");
+});
+
+/* ---------- Buttons and keys ---------- */
+
+$("browse").onclick = () => $("fileInput").click();
+$("fileInput").onchange = event => {
+    addFiles(event.target.files);
+    event.target.value = "";
+};
+$("connectButton").onclick = () => vault ? reconnect() : chooseVault();
+$("changeVault").onclick = chooseVault;
+$("refresh").onclick = scan;
+$("filter").oninput = renderFolders;
+$("filter").onkeydown = event => {
+    if (event.key !== "Enter") return;
+    const first = visibleFolders()[0];
+    if (first) selectFolder(first.path);
+};
+$("newFolder").onclick = () => {
+    $("newFolderForm").hidden = false;
+    $("newFolderName").value = "";
+    $("newFolderName").placeholder = "New folder in " + (selected || vault.name);
+    $("newFolderName").focus();
+};
+$("cancelFolder").onclick = () => { $("newFolderForm").hidden = true; };
+$("newFolderForm").onsubmit = createFolder;
+$("place").onclick = () => placeNotes([...notes], selected, "ask");
+$("undo").onclick = undo;
+$("dismiss").onclick = () => { $("message").hidden = true; };
+
+// Up and down arrows move through the folders
+$("folderList").onkeydown = event => {
+    if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+    event.preventDefault();
+    const all = [...document.querySelectorAll(".folder")];
+    const at = all.findIndex(b => b.dataset.path === document.activeElement.dataset.path);
+    all[at + (event.key === "ArrowDown" ? 1 : -1)]?.focus();
+};
+
+// Pick up folders you made in Obsidian when you come back to this window
+window.addEventListener("focus", () => {
+    if (Date.now() - lastScan > 5000) scan();
+});
+
+/* ---------- Start ---------- */
+
+async function start() {
+    render();
+    const saved = await recall("vault");
+    if (!saved || vault || !("showDirectoryPicker" in window)) return;
+    vault = saved;
+    selected = await recall("selected") || "";
+    revealFolder(selected);
+    if (await vault.queryPermission({ mode: "readwrite" }) === "granted") await openVault();
+    else render();
+}
+
+start();
+</script>
+
+</body>
+
+</html>
