@@ -2,6 +2,8 @@
 
 # Note Drop
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/spiderdum9d)
+
 **Drop in your `.md` files, pick a folder in your vault, and they're filed.**
 
 Note Drop is a single HTML file that puts Markdown notes where they belong in your Obsidian vault, or in any other folder. No install and no account. It suits notes that pile up in Downloads or on your desktop, such as exports, chat logs and drafts.
